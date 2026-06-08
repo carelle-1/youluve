@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "319151072956",
+    "project_id": "proyouluve",
+    "storage_bucket": "proyouluve.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319151072956:android:d6d9144578739d102652b9",
+        "android_client_info": {
+          "package_name": "youluve.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGf5rPOoN-z9IDSyJgI7bKQV4BGY5KD8g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
